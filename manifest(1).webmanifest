@@ -1,0 +1,19 @@
+{
+  "name": "Niveles Químicos RIANSA",
+  "short_name": "Niveles RIANSA",
+  "description": "Registro de niveles y consumo de productos químicos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F4F7",
+  "theme_color": "#0B4D2E",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
