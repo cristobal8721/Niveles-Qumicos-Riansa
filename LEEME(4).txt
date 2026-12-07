@@ -1,0 +1,14 @@
+ACTUALIZACIÓN DE NIVELES QUÍMICOS – RIANSA
+
+Esta versión conserva las funciones anteriores: depósitos múltiples, historial, edición y eliminación de registros y gasto general diario por batería.
+
+Mejoras visuales:
+- Encabezado con el logotipo oficial blanco de RIANSA, obtenido del sitio oficial https://www.riansa.com.mx/.
+- Icono de aplicación con una A estilizada y acentos verdes, inspirado en la identidad visual del logotipo.
+- Nombre corto de la aplicación actualizado a RIANSA Niveles.
+
+IMPORTANTE:
+- Reemplaza los archivos de la aplicación por los de este paquete.
+- Conserva la carpeta .github y el flujo de GitHub Pages que ya existe en tu repositorio.
+- No borres los datos del navegador ni desinstales la aplicación: los registros locales se conservan en el mismo dispositivo y dominio.
+- El logotipo del encabezado se carga desde el sitio oficial de RIANSA; requiere conexión a internet para descargarse si no está en caché.
